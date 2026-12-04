@@ -1,3 +1,4 @@
+// Feature branch update: improving the Study Planner application.
 import { useEffect, useMemo, useState } from 'react';
 import { GraduationCap, Plus } from 'lucide-react';
 import { DeleteConfirmModal } from './components/DeleteConfirmModal';
@@ -137,12 +138,12 @@ export default function App() {
         prev.map((item) =>
           item.id === editingTask.id
             ? {
-                ...item,
-                title: formData.title,
-                subject: formData.subject,
-                dueDate: formData.dueDate,
-                priority: formData.priority,
-              }
+              ...item,
+              title: formData.title,
+              subject: formData.subject,
+              dueDate: formData.dueDate,
+              priority: formData.priority,
+            }
             : item
         )
       );
@@ -166,9 +167,9 @@ export default function App() {
       prev.map((item) =>
         item.id === taskId
           ? {
-              ...item,
-              status: item.status === 'completed' ? 'pending' : 'completed',
-            }
+            ...item,
+            status: item.status === 'completed' ? 'pending' : 'completed',
+          }
           : item
       )
     );
