@@ -1,0 +1,6 @@
+{
+  "name": "Study Planner",
+  "description": "A modern academic task and study schedule organizer for college students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
